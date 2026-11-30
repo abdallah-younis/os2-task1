@@ -9,7 +9,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: "testing github actions"
-        run : pwd
-      - name : "printing name"
-        run : echo "Abdallah"
+      - uses : actions/checkout@v3
+      - name : "testing"
+        run : ls 
